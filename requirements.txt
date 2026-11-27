@@ -1,0 +1,5 @@
+requests>=2.25
+qrcode>=7.3
+PyQt5>=5.15
+yt-dlp>=2023.1.1
+imageio-ffmpeg>=0.4.9

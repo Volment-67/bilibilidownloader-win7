@@ -1,0 +1,31 @@
+# --- 登录凭证，绝对不能提交 ---
+.bili_downloader_cookie.json
+bili_cookie.json
+bili_cookies.txt
+*cookie*.json
+*cookie*.txt
+*.netscape.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- 打包产物 ---
+build/
+dist/
+*.spec
+
+# --- 下载下来的视频 / 截图 ---
+*.mp4
+*.flv
+*.m4s
+*.ass
+
+# --- 编辑器 / 系统 ---
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
